@@ -1,0 +1,25 @@
+Information OldTargetApi: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details. @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:18
+Information GradleDependency: A newer version of androidx.core:core-ktx than 1.15.0 is available: 1.19.1 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:120
+Information GradleDependency: A newer version of androidx.core:core-splashscreen than 1.0.1 is available: 1.2.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:121
+Information GradleDependency: A newer version of androidx.activity:activity-compose than 1.9.3 is available: 1.13.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:122
+Information GradleDependency: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.1 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:123
+Information GradleDependency: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:124
+Information GradleDependency: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:125
+Information GradleDependency: A newer version of androidx.lifecycle:lifecycle-process than 2.8.7 is available: 2.11.1 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:126
+Information GradleDependency: A newer version of androidx.navigation:navigation-compose than 2.8.5 is available: 2.10.2 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:134
+Information GradleDependency: A newer version of androidx.media3:media3-exoplayer than 1.5.1 is available: 1.11.1 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:137
+Information GradleDependency: A newer version of androidx.media3:media3-session than 1.5.1 is available: 1.11.1 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:138
+Information GradleDependency: A newer version of androidx.media3:media3-common than 1.5.1 is available: 1.11.1 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:139
+Information GradleDependency: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.5 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:143
+Information GradleDependency: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.5 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:144
+Information GradleDependency: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.5 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:145
+Information GradleDependency: A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.3.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:146
+Information GradleDependency: A newer version of androidx.documentfile:documentfile than 1.0.1 is available: 1.1.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:147
+Information GradleDependency: A newer version of androidx.palette:palette-ktx than 1.0.0 is available: 1.1.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:151
+Information GradleDependency: A newer version of androidx.glance:glance-appwidget than 1.1.1 is available: 1.2.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:154
+Information GradleDependency: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:163
+Information GradleDependency: A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:164
+Information GradleDependency: A newer version of androidx.test:rules than 1.6.1 is available: 1.7.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:165
+Information GradleDependency: A newer version of androidx.test:core-ktx than 1.6.1 is available: 1.7.0 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:166
+Information GradleDependency: A newer version of androidx.room:room-testing than 2.6.1 is available: 2.8.5 @ /home/runner/work/AURALIS/AURALIS/build-project/app/build.gradle.kts:167
+TOTAL {'Information': 24}
