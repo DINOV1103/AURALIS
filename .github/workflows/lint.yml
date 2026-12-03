@@ -1,0 +1,66 @@
+# AURALIS — Android Lint (HTML/XML hisobot "ci-lint" branch'iga)
+name: Android Lint
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths-ignore: [ '**.md', 'auralis_*.png' ]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lint-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.11.1" }
+      - name: Loyiha
+        timeout-minutes: 2
+        run: bash assemble.sh build-project
+      - name: lintRelease
+        id: lint
+        timeout-minutes: 20
+        working-directory: build-project
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          gradle lintRelease --no-daemon --console=plain 2>&1 | tee ../lint.log
+      - name: Hisobot
+        if: always()
+        timeout-minutes: 3
+        run: |
+          R=/tmp/out; mkdir -p $R
+          cp build-project/app/build/reports/lint-results-release.* $R/ 2>/dev/null || true
+          cp lint.log $R/ 2>/dev/null || true
+          python3 - <<'PY' > $R/summary.txt
+          import xml.etree.ElementTree as ET, collections
+          try:
+              r=ET.parse('/tmp/out/lint-results-release.xml').getroot()
+          except Exception as e:
+              print("no xml report:", e); raise SystemExit
+          c=collections.Counter()
+          for i in r.iter('issue'):
+              c[i.get('severity')]+=1
+              loc=i.find('location')
+              print(f"{i.get('severity')} {i.get('id')}: {i.get('message')} @ {loc.get('file').split('/src/')[-1] if loc is not None else ''}:{loc.get('line') if loc is not None else ''}")
+          print("TOTAL", dict(c))
+          PY
+          tail -1 $R/summary.txt >> "$GITHUB_STEP_SUMMARY"
+          echo "${GITHUB_SHA}" > $R/commit.txt; echo "${{ steps.lint.outcome }}" > $R/status.txt
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git checkout -q --orphan ci-lint; git rm -rfq . ; git clean -ffdxq
+          cp -r $R/* . ; git add -A; git commit -qm "lint ${GITHUB_SHA::7} ${{ steps.lint.outcome }}" || true
+          git push -qf origin ci-lint
+      - name: Holat
+        if: steps.lint.outcome != 'success'
+        run: exit 1

@@ -1,0 +1,65 @@
+# AURALIS — JVM unit testlari (soxta natija yo'q: hisobot XML'lari "ci-unit" branch'iga yoziladi)
+name: Unit tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths-ignore: [ '**.md', 'auralis_*.png' ]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: unit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.11.1" }
+      - name: Loyiha
+        timeout-minutes: 2
+        run: bash assemble.sh build-project
+      - name: testDebugUnitTest
+        id: tests
+        timeout-minutes: 20
+        working-directory: build-project
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          gradle testDebugUnitTest --no-daemon --stacktrace --console=plain 2>&1 | tee ../unit.log
+      - name: Natijalar
+        if: always()
+        timeout-minutes: 3
+        run: |
+          R=/tmp/out; mkdir -p $R/xml
+          cp build-project/app/build/test-results/testDebugUnitTest/*.xml $R/xml/ 2>/dev/null || true
+          cp -r build-project/app/build/reports/tests/testDebugUnitTest $R/html 2>/dev/null || true
+          cp unit.log $R/ 2>/dev/null || true
+          python3 - <<'PY' > $R/summary.txt
+          import glob, xml.etree.ElementTree as ET
+          t=f=e=s=0
+          for p in glob.glob('/tmp/out/xml/*.xml'):
+              r=ET.parse(p).getroot(); t+=int(r.get('tests',0)); f+=int(r.get('failures',0)); e+=int(r.get('errors',0)); s+=int(r.get('skipped',0))
+              for tc in r.iter('testcase'):
+                  st='FAIL' if tc.find('failure') is not None or tc.find('error') is not None else ('SKIP' if tc.find('skipped') is not None else 'PASS')
+                  print(f"{st} {tc.get('classname')}.{tc.get('name')}")
+          print(f"TOTAL tests={t} failures={f} errors={e} skipped={s}")
+          PY
+          tail -1 $R/summary.txt >> "$GITHUB_STEP_SUMMARY"
+          echo "${GITHUB_SHA}" > $R/commit.txt
+          echo "${{ steps.tests.outcome }}" > $R/status.txt
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git checkout -q --orphan ci-unit; git rm -rfq . ; git clean -ffdxq
+          cp -r $R/* . ; git add -A; git commit -qm "unit ${GITHUB_SHA::7} ${{ steps.tests.outcome }}" || true
+          git push -qf origin ci-unit
+      - name: Holat
+        if: steps.tests.outcome != 'success'
+        run: exit 1
