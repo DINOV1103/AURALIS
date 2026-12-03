@@ -1,0 +1,42 @@
+device: 14 (API 34)
+PASS  MediaStore 8 ta test faylini indeksladi (8)
+PASS  release APK o'rnatildi
+APK size bytes: 4940953
+    versionCode=1 minSdk=26 targetSdk=35
+    versionName=1.0.0
+PASS  INTERNET ruxsati yo'q (oflayn)
+PASS  READ_MEDIA_AUDIO berildi
+TotalTime: 2680
+WaitTime: 2690
+FAIL  onboarding 'Boshlash'
+FAIL  skanerlashdan keyin bosh sahifa ochildi
+FAIL  kutubxonada: Aurora Test Tone
+FAIL  kutubxonada: Bass Pulse
+FAIL  kutubxonada: Morning Light
+FAIL  kutubxonada: Night Drive
+FAIL  kutubxonada: Opus Wave
+FAIL  kutubxonada: plain_wave
+PASS  2 s 'Notification Ping' filtrlandi
+FAIL  dublikat (Download nusxasi) bitta ko'rinadi
+FAIL  ijro boshlandi (PlaybackState=PLAYING)
+session: 
+FAIL  markaziy Player tugmasi Now Playing'ni ochdi
+FAIL  joylangan LRC matn ko'rsatildi
+FAIL  ekvalayzer presetlari
+FAIL  ilova fonda — ijro davom etmoqda
+FAIL  ekran o'chiq — ijro davom etmoqda
+FAIL  MEDIA_PAUSE tugmasi (qulf ekranida)
+FAIL  MEDIA_PLAY tugmasi
+FAIL  MEDIA_NEXT keyingi qo'shiqqa o'tdi ( -> )
+FAIL  media bildirishnomasi mavjud
+PASS  til almashtirildi (EN)
+FAIL  qidiruv 'bass' -> Bass Pulse
+~40 s tinglash (statistika yozilishi uchun)
+FAIL  statistika haqiqiy tinglashdan yozildi
+PASS  crash/ANR yo'q
+           TOTAL PSS:    30371            TOTAL RSS:   118920       TOTAL SWAP PSS:    17621
+Total frames rendered: 5
+Janky frames: 5 (100.00%)
+Janky frames (legacy): 5 (100.00%)
+FAILS=21
+RESULT: FAIL

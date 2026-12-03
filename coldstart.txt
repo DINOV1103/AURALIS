@@ -1,0 +1,7 @@
+Starting: Intent { cmp=uz.dinov.auralis/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: uz.dinov.auralis/.MainActivity
+TotalTime: 2680
+WaitTime: 2690
+Complete
