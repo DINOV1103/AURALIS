@@ -25,12 +25,13 @@ data class Lyrics(
 }
 
 object LrcParser {
+    private const val BOM = 0xFEFF
     private val timeTag = Regex("\\[(\\d{1,3}):(\\d{1,2})(?:[.:](\\d{1,3}))?]")
     private val metaTag = Regex("^\\[([a-zA-Z]+):(.*)]\\s*$")
     private val enhancedWord = Regex("<\\d{1,3}:\\d{1,2}(?:[.:]\\d{1,3})?>")
 
     fun parse(raw: String, source: String = ""): Lyrics {
-        val text = raw.removePrefix("﻿").replace("\r\n", "\n").replace('\r', '\n')
+        val text = raw.dropWhile { it.code == BOM }.replace("\r\n", "\n").replace('\r', '\n')
         val synced = ArrayList<LyricLine>()
         var offset = 0L
         val plain = ArrayList<String>()

@@ -60,6 +60,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -313,7 +314,7 @@ private fun SortMenu(open: Boolean, current: SortSpec, onDismiss: () -> Unit, on
 @Composable
 fun AlphabetRail(letters: List<Char>, modifier: Modifier = Modifier, onLetter: (Char) -> Unit) {
     if (letters.size < 2) return
-    var height by remember { mutableStateOf(1) }
+    var height by remember { mutableIntStateOf(1) }
     val pick: (Float) -> Unit = { y -> onLetter(letters[((y / height) * letters.size).toInt().coerceIn(0, letters.size - 1)]) }
     Column(
         modifier.fillMaxHeight().width(22.dp).clip(RoundedCornerShape(11.dp)).background(Color(0x14FFFFFF))

@@ -13,4 +13,6 @@
     <!-- APK sifatida tarqatiladi; Play'dagi targetSdk muddati LIMITATIONS.md da ochiq yozilgan -->
     <issue id="ExpiredTargetSdkVersion" severity="informational" />
     <issue id="OldTargetApi" severity="informational" />
+    <!-- Themed (monochrome) ikonka bir rangli siluet talab qiladi; rasmiy logo qayta chizilmasligi kerak (LIMITATIONS.md) -->
+    <issue id="MonochromeLauncherIcon" severity="ignore" />
 </lint>

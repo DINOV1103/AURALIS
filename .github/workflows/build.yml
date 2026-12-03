@@ -85,7 +85,7 @@ jobs:
           cp build-project/app/build/outputs/apk/debug/app-debug.apk "dist/AURALIS-$VER-debug.apk"
           BT="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
           "$BT/apksigner" verify --print-certs "dist/AURALIS-$VER.apk" | tee dist/signature.txt
-          "$BT/aapt2" dump badging "dist/AURALIS-$VER.apk" | head -20 > dist/badging.txt || true
+          "$BT/aapt2" dump badging "dist/AURALIS-$VER.apk" | grep -vE "^(application-label-|locales:|densities:)" > dist/badging.txt || true
           ls -l dist | tee dist/sizes.txt
           echo "mode=$SIGN_MODE" >> dist/signature.txt
 

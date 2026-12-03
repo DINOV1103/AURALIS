@@ -12,7 +12,7 @@ LRC=$'[00:00.50]AURALIS smoke testi\n[00:04.00]Bu qator toʻrtinchi soniyada\n[0
 ffmpeg $F -f lavfi -i "$(src '0.30*sin(2*PI*440*t)+0.45*sin(2*PI*55*t)*(0.5+0.5*sin(2*PI*2*t))' 40)" -c:a libmp3lame -b:a 192k -id3v2_version 3 \
   -metadata title="Aurora Test Tone" -metadata artist="AURALIS Lab" -metadata album="Smoke Album" -metadata genre="Electronic" -metadata track=1 -metadata date=2026 \
   -metadata lyrics="$LRC" "$M/aurora_test_tone.mp3"
-ffmpeg $F -f lavfi -i "$(src '0.5*sin(2*PI*48*t)*(0.5+0.5*sin(2*PI*1.5*t))+0.2*sin(2*PI*880*t)' 45)" -c:a flac \
+ffmpeg $F -f lavfi -i "$(src '0.5*sin(2*PI*48*t)*(0.5+0.5*sin(2*PI*1.5*t))+0.2*sin(2*PI*880*t)' 150)" -c:a flac \
   -metadata title="Bass Pulse" -metadata artist="AURALIS Lab" -metadata album="Smoke Album" -metadata genre="Electronic" -metadata track=2 \
   -metadata LYRICS="$LRC" -metadata REPLAYGAIN_TRACK_GAIN="-3.20 dB" "$M/bass_pulse.flac"
 ffmpeg $F -f lavfi -i "$(src '0.35*sin(2*PI*220*t)+0.15*sin(2*PI*1320*t)' 35)" -c:a libvorbis -q:a 5 \

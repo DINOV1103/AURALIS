@@ -3,6 +3,7 @@ package uz.dinov.auralis.ui
 import android.graphics.Bitmap
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
@@ -120,6 +121,7 @@ fun AuralisTheme(flags: ThemeFlags, accent: AccentColors, content: @Composable (
     )
     MaterialTheme(colorScheme = scheme, typography = AuralisTypography) {
         CompositionLocalProvider(
+            LocalContentColor provides Aur.TextPrimary,
             LocalAccent provides AccentColors(primary, secondary),
             LocalThemeFlags provides flags,
             content = content,

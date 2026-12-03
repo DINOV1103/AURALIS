@@ -27,7 +27,8 @@ tap() {
   echo "NOT FOUND: $1"; cp /tmp/ui.xml "$OUT/notfound_$(echo "$1" | tr -cd 'A-Za-z0-9')_$(date +%s).xml" 2>/dev/null; return 1
 }
 back() { adb shell input keyevent KEYCODE_BACK; sleep 1.5; }
-session_state() { adb shell dumpsys media_session | tr -d '\r' | grep -A12 "package=$PKG" | grep -o "state=PlaybackState {state=[0-9]*" | head -1 | grep -o "[0-9]*$"; }
+# Android 13+: "state=PlaybackState {state=PLAYING(3), ..."; eski: "state=PlaybackState {state=3, ..."
+session_state() { adb shell dumpsys media_session | tr -d '\r' | grep -A30 "package=$PKG" | grep -o "PlaybackState {state=[A-Z_]*(*[0-9]*" | head -1 | grep -o "[0-9]*$"; }
 session_title() { adb shell dumpsys media_session | tr -d '\r' | grep -A20 "package=$PKG" | grep -o "description=[^,]*" | head -1; }
 wait_state() { for i in $(seq 1 ${2:-20}); do [ "$(session_state)" = "$1" ] && return 0; sleep 1; done; return 1; }
 q() { adb shell content query --uri content://media/external/audio/media --projection _display_name:duration 2>/dev/null | tr -d '\r'; }
@@ -71,7 +72,8 @@ dump; [ -n "$(find_xy "Bosh sahifa")" ]; check "skanerlashdan keyin bosh sahifa 
 # ---------------- 4) Kutubxona: faqat haqiqiy fayllar, filtr va dublikat
 tap "Kutubxona"; shot 04_library 3
 dump
-for t in "Aurora Test Tone" "Bass Pulse" "Morning Light" "Night Drive" "Opus Wave" "Plain Wave"; do
+# WAV fayl uchun MediaStore INFO teglarini o'qimaydi — sarlavha fayl nomidan olinadi (plain_wave)
+for t in "Aurora Test Tone" "Bass Pulse" "Morning Light" "Night Drive" "Opus Wave" "plain_wave"; do
   [ -n "$(find_xy "$t")" ]; check "kutubxonada: $t" $?
 done
 [ -z "$(find_xy "Notification Ping")" ]; check "2 s 'Notification Ping' filtrlandi" $?

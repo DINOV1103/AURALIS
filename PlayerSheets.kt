@@ -37,6 +37,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
@@ -68,7 +69,7 @@ fun QueueSheet(onDismiss: () -> Unit) {
     val sheet = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val items = remember { mutableStateListOf<Pair<Int, QueueEntry>>() }
     var dragging by remember { mutableStateOf(false) }
-    var uidSeed by remember { mutableStateOf(0) }
+    var uidSeed by remember { mutableIntStateOf(0) }
     LaunchedEffect(state.queue) {
         if (!dragging) { items.clear(); items.addAll(state.queue.mapIndexed { i, q -> (uidSeed + i) to q }); uidSeed += state.queue.size + 1 }
     }

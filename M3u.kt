@@ -10,7 +10,7 @@ object M3u {
         val out = ArrayList<Entry>()
         var pendingTitle: String? = null
         var pendingDur: Int? = null
-        for (raw in text.removePrefix("﻿").lineSequence()) {
+        for (raw in text.dropWhile { it.code == 0xFEFF }.lineSequence()) {
             val line = raw.trim()
             if (line.isEmpty()) continue
             if (line.startsWith("#EXTINF:", ignoreCase = true)) {
