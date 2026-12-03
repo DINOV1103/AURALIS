@@ -166,21 +166,22 @@ private fun ColumnScope.ScanPage() {
     Text(s.obScanTitle, style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center)
     Spacer(Modifier.height(10.dp))
     Text(s.obScanBody, style = MaterialTheme.typography.bodyMedium, color = Aur.TextSecondary, textAlign = TextAlign.Center)
+    val empty = !scan.running && lib.loaded && lib.tracks.isEmpty() && scan.finishedAt > 0
     Spacer(Modifier.weight(1f))
-    Box(contentAlignment = Alignment.Center, modifier = Modifier.size(230.dp)) {
-        ScanRing(progress = if (scan.total > 0) scan.processed.toFloat() / scan.total else if (scan.running) 0f else 1f, running = scan.running, modifier = Modifier.fillMaxSize())
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(animated.toInt().toString(), style = MaterialTheme.typography.displayLarge)
-            Text(s.songs, style = MaterialTheme.typography.titleSmall, color = Aur.TextSecondary)
+    if (!empty) {
+        Box(contentAlignment = Alignment.Center, modifier = Modifier.size(230.dp)) {
+            ScanRing(progress = if (scan.total > 0) scan.processed.toFloat() / scan.total else if (scan.running) 0f else 1f, running = scan.running, modifier = Modifier.fillMaxSize())
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(animated.toInt().toString(), style = MaterialTheme.typography.displayLarge)
+                Text(s.songs, style = MaterialTheme.typography.titleSmall, color = Aur.TextSecondary)
+            }
         }
-    }
-    Spacer(Modifier.height(16.dp))
-    Text(
-        if (scan.running && scan.total > 0) s.scanProgress(scan.processed, scan.total) else if (scan.running) s.scanning else s.songsFound(lib.tracks.size),
-        style = MaterialTheme.typography.titleMedium, color = Aur.TextSecondary,
-    )
-    Spacer(Modifier.weight(1f))
-    if (!scan.running && lib.loaded && lib.tracks.isEmpty()) {
+        Spacer(Modifier.height(16.dp))
+        Text(
+            if (scan.running && scan.total > 0) s.scanProgress(scan.processed, scan.total) else if (scan.running) s.scanning else s.songsFound(lib.tracks.size),
+            style = MaterialTheme.typography.titleMedium, color = Aur.TextSecondary,
+        )
+    } else {
         EmptyState(Icons.Rounded.LibraryMusic, s.emptyLibraryTitle, s.emptyLibraryBody) {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 GhostButton(s.rescan, { container.library.requestRescan() }, icon = Icons.Rounded.Refresh)
@@ -190,6 +191,7 @@ private fun ColumnScope.ScanPage() {
             GhostButton(s.permissionSettings, { openAppSettings(context) }, icon = Icons.Rounded.Settings)
         }
     }
+    Spacer(Modifier.weight(1f))
     GradientButton(
         if (!scan.running && lib.tracks.isNotEmpty()) s.obContinue else s.skip,
         onClick = finish, modifier = Modifier.fillMaxWidth(),

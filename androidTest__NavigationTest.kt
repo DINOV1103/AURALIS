@@ -2,6 +2,8 @@ package uz.dinov.auralis
 
 import android.Manifest
 import android.os.Build
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
@@ -33,7 +35,7 @@ class NavigationTest {
             compose.waitUntil(timeout) { has(text) }
         } catch (e: Throwable) {
             val visible = compose.onAllNodes(hasText("", substring = true)).fetchSemanticsNodes()
-                .mapNotNull { it.config.getOrNull(androidx.compose.ui.semantics.SemanticsProperties.Text)?.joinToString() }
+                .mapNotNull { node -> node.config.getOrNull(SemanticsProperties.Text)?.joinToString() }
                 .take(40).joinToString(" | ")
             throw AssertionError("'$text' topilmadi. Ekranda: $visible", e)
         }

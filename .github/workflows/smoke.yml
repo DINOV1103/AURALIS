@@ -3,11 +3,9 @@
 # APK yig'ish (build.yml) bu testdan mustaqil — bu yerda alohida yig'iladi.
 name: Emulator smoke test
 
+# Foydalanuvchi so'rovi bilan avtomatik ishga tushirish o'chirilgan — faqat qo'lda (Actions → Run workflow)
 on:
   workflow_dispatch:
-  push:
-    branches: [ main ]
-    paths-ignore: [ '**.md', 'auralis_*.png' ]
 
 permissions:
   contents: write
