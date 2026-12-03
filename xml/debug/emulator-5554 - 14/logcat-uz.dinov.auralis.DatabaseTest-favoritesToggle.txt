@@ -1,0 +1,40 @@
+12-03 07:40:50.725  4386  4615 I TestRunner: started: favoritesToggle(uz.dinov.auralis.DatabaseTest)
+12-03 07:40:50.742   516   516 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-03 07:40:50.745   516   908 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-03 07:40:50.746  1013  1040 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-03 07:40:50.747  1013  1345 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10131]]
+12-03 07:40:50.747  1013  1345 D BtGatt.ScanManager: stop gattClientScanNative
+12-03 07:40:50.752  1013  1040 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-03 07:40:50.755  1013  1345 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-03 07:40:50.755  1013  1176 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-03 07:40:50.755  1013  1176 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-03 07:40:50.758  1013  1345 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-03 07:40:50.759  1013  1202 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-03 07:40:50.759  1013  1202 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-03 07:40:50.759  1013  1345 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-03 07:40:50.760  1013  1202 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-03 07:40:50.760  1013  1202 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-03 07:40:50.760  1013  1345 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-03 07:40:50.760  1013  1202 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-03 07:40:50.760  1013  1202 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-03 07:40:50.760  1013  1345 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-03 07:40:50.760  1013  1202 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-03 07:40:50.760  1013  1202 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-03 07:40:50.760  1013  1345 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-03 07:40:50.760  1013  1202 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-03 07:40:50.760  1013  1202 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-03 07:40:50.763  1013  1345 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+12-03 07:40:50.764  1013  1345 D BtGatt.ScanManager: configureRegularScanParams() - queue empty, scan stopped
+12-03 07:40:50.785  1013  1040 D BtGatt.GattService: unregisterScanner() - scannerId=2
+12-03 07:40:50.785  1013  1040 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:2
+12-03 07:40:50.786  1427  1490 W MagicTether: [TetherListenerService] Invalid account list. [CONTEXT service_id=276 ]
+12-03 07:40:50.786  1427  4005 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+12-03 07:40:50.786  1427  4005 D BluetoothAdapter: isLeEnabled(): ON
+12-03 07:40:50.791  1427  3564 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-03 07:40:50.793   516   908 I RemoteProvisionSysSvc: Fetching key 10131 for client 129881519
+12-03 07:40:50.793   516   908 I RegistrationProxy: getKeyAsync operation started with callback 122256828
+12-03 07:40:50.793  3666  3786 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 41168779
+12-03 07:40:50.794  3666  3786 I RkpdRegistrationBinder: Key successfully assigned to client
+12-03 07:40:50.794   516   516 I RemoteProvisionSysSvc: Successfully fetched key for client 129881519
+12-03 07:40:50.803  1473  4581 I MdiSyncModule: initializing module...
+12-03 07:40:50.809  4386  4615 I TestRunner: finished: favoritesToggle(uz.dinov.auralis.DatabaseTest)

@@ -1,0 +1,66 @@
+12-03 07:40:50.427  4386  4615 I TestRunner: started: statsAggregatesRealEvents(uz.dinov.auralis.DatabaseTest)
+12-03 07:40:50.429  1473  4580 W MagicTether: [MagicTetherInitializer] Invalid account list. [CONTEXT service_id=276 ]
+12-03 07:40:50.432  1473  4580 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.maps#com.google.android.gms, using defaults.
+12-03 07:40:50.439  1473  4580 I Google Maps Android API: Validating conditions for requesting maps_core feature. [CONTEXT service_id=71 ]
+12-03 07:40:50.439  1473  4580 I Google Maps Android API: Is maps_core feature installed? 1 [CONTEXT service_id=71 ]
+12-03 07:40:50.439  1473  4580 I Google Maps Android API: cutoffSize=2147483648, internalFreeBytes=5369864192
+12-03 07:40:50.439  1473  4580 I Google Maps Android API: Eligible to request maps_core feature. [CONTEXT service_id=71 ]
+12-03 07:40:50.442  1473  4580 I Google Maps Android API: maps_core feature request succeeded. [CONTEXT service_id=71 ]
+12-03 07:40:50.446  1473  4581 I MS_Utils: version of com.google.android.apps.maps = 1066937505
+12-03 07:40:50.448  1427  1427 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.magictether, using defaults.
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.playlog.uploader failed
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.ClearcutInitChimeraIntentService.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at zdm.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.DefaultPriorityClearcutInitChimeraIntentService.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-03 07:40:50.450  1473  3225 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
+12-03 07:40:50.461  1427  3564 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-03 07:40:50.474  1427  4610 I LSR     : Handling LSR module init in persistent process [CONTEXT service_id=277 ]
+12-03 07:40:50.519  1473  3374 W gle.android.gms: Long monitor contention with owner GoogleApiHandler (1739) at boolean abnp.d(abno, android.content.ServiceConnection, java.lang.String, java.util.concurrent.Executor)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):15) waiters=0 in boolean abnp.d(abno, android.content.ServiceConnection, java.lang.String, java.util.concurrent.Executor) for 442ms
+12-03 07:40:50.525  4187  4259 W MetricsFeatureProvider: Disabled westworld logs writing!!!
+12-03 07:40:50.536  1427  2143 I LSR     : No upload requests, reporting should be disabled [CONTEXT service_id=277 ]
+12-03 07:40:50.538   334  4655 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-03 07:40:50.538  1427  4610 I LSR     : Refreshing periodic location reporting state [CONTEXT service_id=277 ]
+12-03 07:40:50.543  1473  4580 I GmsDebugLogger: [53] +maps_core:-1
+12-03 07:40:50.546  1427  2143 I LSR     : No upload requests, reporting should be disabled [CONTEXT service_id=277 ]
+12-03 07:40:50.547  1427  2939 I LSR     : Reporting should be enabled: false [CONTEXT service_id=277 ]
+12-03 07:40:50.548  1427  2939 I LSR     : Stopping periodic location reporting [CONTEXT service_id=277 ]
+12-03 07:40:50.549   334  4657 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-03 07:40:50.552   334  4656 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-03 07:40:50.560   822   900 D EGL_emulation: app_time_stats: avg=1837.18ms min=1837.18ms max=1837.18ms count=1
+12-03 07:40:50.561  2197  2804 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
+12-03 07:40:50.561  2197  2804 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
+12-03 07:40:50.564  1653  1672 I ogle.android.as: Background concurrent copying GC freed 98984(4966KB) AllocSpace objects, 6(312KB) LOS objects, 49% free, 6825KB/13MB, paused 7.363ms,30us total 1.277s
+12-03 07:40:50.577   334  4657 I resolv  : res_nsend: used send_dg 168 terrno: 0
+12-03 07:40:50.577   334  4657 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-03 07:40:50.578  1653  1653 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.googlequicksearchbox.
+12-03 07:40:50.580   334  4656 I resolv  : res_nsend: used send_dg 264 terrno: 0
+12-03 07:40:50.580   334  4656 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-03 07:40:50.583  1653  2728 I AiAiEcho: AppIndexer Package:[com.google.android.googlequicksearchbox] UserProfile:[0] Enabled:[true].
+12-03 07:40:50.583  1653  2728 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.googlequicksearchbox], userId:[0], reason:[package is updated.].
+12-03 07:40:50.584  2197  2804 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/captions_i18n_v0_20210623_manifest.json'
+12-03 07:40:50.584  4187  4259 W AppSearchIndex: schedule indexing, force = true
+12-03 07:40:50.594  1427  2136 W .gms.persistent: Long monitor contention with owner lowpool[3] (2155) at android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:7464) waiters=0 in android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean) for 102ms
+12-03 07:40:50.598  1473  3241 D TrafficStats: tagSocket(109) with statsTag=0x30000408, statsUid=-1
+12-03 07:40:50.608  1427  4005 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+12-03 07:40:50.617   516  2492 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-03 07:40:50.618  1427  3948 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-03 07:40:50.618  1427  3564 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-03 07:40:50.624  1653  2795 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/captions_i18n_v0_20210623_manifest.json'
+12-03 07:40:50.624  2197  3532 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 3481 bytes from URL [https://storage.googleapis.com/captions/captions_i18n_v0_20210623_manifest.json].
+12-03 07:40:50.628  1653  2795 I AstreaHttpConnection: Download completed for url [https://storage.googleapis.com/captions/captions_i18n_v0_20210623_manifest.json].
+12-03 07:40:50.631  1427  4005 D BluetoothAdapter: isLeEnabled(): ON
+12-03 07:40:50.644  4187  4259 W MetricsFeatureProvider: Disabled westworld logs writing!!!
+12-03 07:40:50.648  1013  1040 D BtGatt.GattService: stopScan() - queue size =2
+12-03 07:40:50.653  4386  4615 I TestRunner: finished: statsAggregatesRealEvents(uz.dinov.auralis.DatabaseTest)

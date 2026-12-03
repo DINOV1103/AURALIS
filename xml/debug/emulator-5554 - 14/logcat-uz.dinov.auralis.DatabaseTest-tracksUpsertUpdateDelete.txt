@@ -1,0 +1,55 @@
+12-03 07:40:50.810  4386  4615 I TestRunner: started: tracksUpsertUpdateDelete(uz.dinov.auralis.DatabaseTest)
+12-03 07:40:50.814  1013  1040 D BtGatt.GattService: registerScanner() - UUID=d9bc4b4a-872f-4003-b31b-b96257c3138f
+12-03 07:40:50.815  1013  1040 I bt_stack: [INFO:le_scanning_manager.cc(155)] RegisterScanner in shim layer
+12-03 07:40:50.816  1013  1202 D BtGatt.GattService: onScannerRegistered() - UUID=d9bc4b4a-872f-4003-b31b-b96257c3138f, scannerId=2, status=0
+12-03 07:40:50.816  1427  1438 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+12-03 07:40:50.817  1013  1040 D BtGatt.GattService: start scan with filters
+12-03 07:40:50.819  1013  1040 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+12-03 07:40:50.821  1013  1040 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
+12-03 07:40:50.821  1013  1040 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-03 07:40:50.821  1013  1040 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-03 07:40:50.822  1013  1345 D BtGatt.ScanManager: handling starting scan
+12-03 07:40:50.836  3072  3126 W SystemServiceRegistry: No service published for: persistent_data_block
+12-03 07:40:50.839  1427  3564 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-03 07:40:50.849  4386  4615 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+12-03 07:40:50.849   516   527 I system_server: Background young concurrent copying GC freed 643696(22MB) AllocSpace objects, 68(1360KB) LOS objects, 43% free, 28MB/51MB, paused 787us,62us total 237.288ms
+12-03 07:40:50.864  1427  3483 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-03 07:40:50.868   516   605 I RoleService: Granting default roles...
+12-03 07:40:50.872  1473  4581 I MdiSyncModule: module initialization completed
+12-03 07:40:50.878  1473  1473 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-03 07:40:50.879  1653  3295 W ogle.android.as: Long monitor contention with owner aiai-min-shared-0 (2097) at java.lang.Object erb.b()(PG:2) waiters=0 in java.lang.Object erb.b() for 606ms
+12-03 07:40:50.881  1473  1473 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:2676)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at cjj.c(PG:7)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at cju.g(PG:8)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at cju.i(Unknown Source:3)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at cju.h(PG:2)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at cjv.a(PG:3)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at dgq.run(PG:41)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at dgq.run(PG:69)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at dgq.run(PG:67)
+12-03 07:40:50.882  1653  2097 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1012)
+12-03 07:40:50.884  1473  1473 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-03 07:40:50.887  1653  1653 I AiAiEcho: AppFetcherImpl onPackageChanged com.android.camera2.
+12-03 07:40:50.889  1653  3298 I AiAiEcho: AppIndexer Package:[com.android.camera2] UserProfile:[0] Enabled:[true].
+12-03 07:40:50.889  1653  3298 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.android.camera2], userId:[0], reason:[package is updated.].
+12-03 07:40:50.892  1653  2164 I SP.AiAi : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-03 07:40:50.927  1427  3483 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-03 07:40:50.934  1653  1653 I SP.AiAi : ====> Starting job {m:b:u:l, bg}
+12-03 07:40:50.936  1427  3483 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-03 07:40:50.938  1653  2033 I SP.AiAi : Successfully got manifest for captions_i18n_v0_background-manifest: manifests:captions_i18n_v0_background-20210623
+12-03 07:40:50.946  1653  3773 I AiAiCaptions: loadManifest(): Successfully loaded embedded manifest of superpack 'captions_i18n_v0_background' (version 20210623)
+12-03 07:40:50.947  1473  3274 I Icing   : Usage reports ok 1, Failed Usage reports 0, indexed 0, rejected 0
+12-03 07:40:50.947  1653  2635 I AiAiCaptions: generateAndDownloadSuperpack(): Successfully created manifest of superpack 'captions_i18n_v0_mandatory' (version 20210623), starting to download. Packs to skip: input_predictions
+12-03 07:40:50.948  1653  2635 I AiAiCaptions: generateAndDownloadSuperpack(): Successfully created manifest of superpack 'captions_i18n_v0_en-US' (version 20210623), starting to download. Packs to skip: input_predictions
+12-03 07:40:50.950  1653  2164 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-03 07:40:50.951   516   544 E system_server: No package ID 7f found for resource ID 0x7f08060c.
+12-03 07:40:50.951   516   544 E system_server: No package ID 7f found for resource ID 0x7f15043b.
+12-03 07:40:50.954  4386  4615 I TestRunner: finished: tracksUpsertUpdateDelete(uz.dinov.auralis.DatabaseTest)

@@ -1,0 +1,49 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "uz.dinov.auralis.debug"
+    test_package: "uz.dinov.auralis.debug.test"
+    test_runner_class: "androidx.test.runner.AndroidJUnitRunner"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/sdcard/Android/media/uz.dinov.auralis.debug/additional_test_output"
+    }
+    no_window_animation: true
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
+  apk_paths: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/apk/debug/app-debug.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+apks_to_install {
+  apk_paths: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/apk/debug/app-debug.apk] on device emulator-5554.
+INFO: Installing [/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Copying files from device to host: /sdcard/Android/media/uz.dinov.auralis.debug/additional_test_output to /home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 14
+INFO: Stop logcat streaming.
+INFO: Uninstalling uz.dinov.auralis.debug for device emulator-5554.
+INFO: Uninstalling uz.dinov.auralis.debug.test for device emulator-5554.
+INFO: Execute uz.dinov.auralis.DatabaseTest.statsAggregatesRealEvents: PASSED
+INFO: Execute uz.dinov.auralis.DatabaseTest.queuePersistsOrder: PASSED
+INFO: Execute uz.dinov.auralis.DatabaseTest.favoritesToggle: PASSED
+INFO: Execute uz.dinov.auralis.DatabaseTest.tracksUpsertUpdateDelete: PASSED
+INFO: Execute uz.dinov.auralis.DatabaseTest.lyricsOffsetStored: PASSED
+INFO: Execute uz.dinov.auralis.DatabaseTest.playlistCrudReorderAndFilesUntouched: PASSED
+INFO: Execute uz.dinov.auralis.DiscoveryAndPlaybackTest.playbackThroughMediaSessionService: PASSED
+INFO: Execute uz.dinov.auralis.DiscoveryAndPlaybackTest.discoversRealFilesWithMetadataAndDetectsRemoval: PASSED
+INFO: Execute uz.dinov.auralis.MigrationTest.currentSchemaMatchesExportedJson: PASSED
+INFO: Execute uz.dinov.auralis.NavigationTest.onboardingNavigationAndLanguages: PASSED

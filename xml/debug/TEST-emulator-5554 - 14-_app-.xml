@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="uz.dinov.auralis.DatabaseTest" tests="10" failures="0" errors="0" skipped="0" time="24.557" timestamp="2026-12-03T07:41:15" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="statsAggregatesRealEvents" classname="uz.dinov.auralis.DatabaseTest" time="0.204" />
+  <testcase name="queuePersistsOrder" classname="uz.dinov.auralis.DatabaseTest" time="0.051" />
+  <testcase name="favoritesToggle" classname="uz.dinov.auralis.DatabaseTest" time="0.075" />
+  <testcase name="tracksUpsertUpdateDelete" classname="uz.dinov.auralis.DatabaseTest" time="0.128" />
+  <testcase name="lyricsOffsetStored" classname="uz.dinov.auralis.DatabaseTest" time="0.054" />
+  <testcase name="playlistCrudReorderAndFilesUntouched" classname="uz.dinov.auralis.DatabaseTest" time="0.209" />
+  <testcase name="playbackThroughMediaSessionService" classname="uz.dinov.auralis.DiscoveryAndPlaybackTest" time="7.479" />
+  <testcase name="discoversRealFilesWithMetadataAndDetectsRemoval" classname="uz.dinov.auralis.DiscoveryAndPlaybackTest" time="0.359" />
+  <testcase name="currentSchemaMatchesExportedJson" classname="uz.dinov.auralis.MigrationTest" time="0.15" />
+  <testcase name="onboardingNavigationAndLanguages" classname="uz.dinov.auralis.NavigationTest" time="14.238" />
+</testsuite>

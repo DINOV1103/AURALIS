@@ -1,0 +1,536 @@
+# 2026-12-03T07:41:15.263228463Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 10
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "DatabaseTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "statsAggregatesRealEvents"
+    start_time {
+      seconds: 1796283650
+      nanos: 635000000
+    }
+    end_time {
+      seconds: 1796283650
+      nanos: 878000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.DatabaseTest-statsAggregatesRealEvents.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DatabaseTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "queuePersistsOrder"
+    start_time {
+      seconds: 1796283650
+      nanos: 895000000
+    }
+    end_time {
+      seconds: 1796283650
+      nanos: 947000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.DatabaseTest-queuePersistsOrder.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DatabaseTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "favoritesToggle"
+    start_time {
+      seconds: 1796283650
+      nanos: 950000000
+    }
+    end_time {
+      seconds: 1796283651
+      nanos: 26000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.DatabaseTest-favoritesToggle.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DatabaseTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "tracksUpsertUpdateDelete"
+    start_time {
+      seconds: 1796283651
+      nanos: 30000000
+    }
+    end_time {
+      seconds: 1796283651
+      nanos: 156000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.DatabaseTest-tracksUpsertUpdateDelete.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DatabaseTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "lyricsOffsetStored"
+    start_time {
+      seconds: 1796283651
+      nanos: 185000000
+    }
+    end_time {
+      seconds: 1796283651
+      nanos: 236000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.DatabaseTest-lyricsOffsetStored.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DatabaseTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "playlistCrudReorderAndFilesUntouched"
+    start_time {
+      seconds: 1796283651
+      nanos: 239000000
+    }
+    end_time {
+      seconds: 1796283651
+      nanos: 444000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.DatabaseTest-playlistCrudReorderAndFilesUntouched.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DiscoveryAndPlaybackTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "playbackThroughMediaSessionService"
+    start_time {
+      seconds: 1796283651
+      nanos: 446000000
+    }
+    end_time {
+      seconds: 1796283658
+      nanos: 918000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.DiscoveryAndPlaybackTest-playbackThroughMediaSessionService.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DiscoveryAndPlaybackTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "discoversRealFilesWithMetadataAndDetectsRemoval"
+    start_time {
+      seconds: 1796283658
+      nanos: 923000000
+    }
+    end_time {
+      seconds: 1796283659
+      nanos: 279000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.DiscoveryAndPlaybackTest-discoversRealFilesWithMetadataAndDetectsRemoval.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MigrationTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "currentSchemaMatchesExportedJson"
+    start_time {
+      seconds: 1796283659
+      nanos: 284000000
+    }
+    end_time {
+      seconds: 1796283659
+      nanos: 437000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.MigrationTest-currentSchemaMatchesExportedJson.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "NavigationTest"
+    test_package: "uz.dinov.auralis"
+    test_method: "onboardingNavigationAndLanguages"
+    start_time {
+      seconds: 1796283659
+      nanos: 446000000
+    }
+    end_time {
+      seconds: 1796283673
+      nanos: 682000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-uz.dinov.auralis.NavigationTest-onboardingNavigationAndLanguages.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/AURALIS/AURALIS/build-project/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

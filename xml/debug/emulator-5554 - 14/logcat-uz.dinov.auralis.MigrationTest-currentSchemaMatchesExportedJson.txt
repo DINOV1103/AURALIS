@@ -1,0 +1,12 @@
+12-03 07:40:59.058  4386  4615 I TestRunner: started: currentSchemaMatchesExportedJson(uz.dinov.auralis.MigrationTest)
+12-03 07:40:59.109   822   901 D MediaDeviceManager: Can not get LocalBluetoothLeBroadcast
+12-03 07:40:59.127   822   822 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-03 07:40:59.132  3072  3072 W binder:3072_2: type=1400 audit(0.0:117): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-03 07:40:59.146  3072  3096 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 07:40:59.155  3072  3096 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 07:40:59.144  3072  3072 W binder:3072_2: type=1400 audit(0.0:118): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-03 07:40:59.217   334  4840 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-03 07:40:59.218  3072  3096 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+12-03 07:40:59.219  3072  3096 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+12-03 07:40:59.220  3072  3096 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+12-03 07:40:59.231  4386  4615 I TestRunner: finished: currentSchemaMatchesExportedJson(uz.dinov.auralis.MigrationTest)

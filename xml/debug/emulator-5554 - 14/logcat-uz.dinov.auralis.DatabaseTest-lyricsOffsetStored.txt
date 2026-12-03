@@ -1,0 +1,38 @@
+12-03 07:40:50.956  4386  4615 I TestRunner: started: lyricsOffsetStored(uz.dinov.auralis.DatabaseTest)
+12-03 07:40:50.960  1653  1653 I SP.AiAi : ====> Starting job {W:b:u:l, bg}
+12-03 07:40:50.970  1653  2164 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 7 scheduled, 7 pending: manifests:webref-2-en-us-19071200 * {m:b:u:l, bg}, manifests:spelling_correction-22110320 * {W:b:I:l, bg}, kg_collections_table:collections_table_main_21980965fbd997111d89f86c16e9e090 * {W:b:u:l, bg}, actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848 * {W:b:u:l, bg}, text-classifier-annotator:tc_model_a3d2c1298643d7cc3b5703308fd5b2d0 * {W:b:u:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 * {W:b:u:l, bg}, text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea * {W:b:u:l, bg}
+12-03 07:40:50.973  1653  2164 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-03 07:40:50.975  1653  2164 I SP.AiAi : Scheduling job with delay of 0s for {W:b:u:l, bg}, 5 candidates
+12-03 07:40:50.979  1473  3907 I LSR     : Empty geofences. [CONTEXT service_id=277 ]
+12-03 07:40:50.980  1473  4580 I MS_RegisterService: Tachyon host: www.google.com, Tachyon port: 443
+12-03 07:40:50.983  1653  2164 I SP.AiAi : Scheduling: job start ({m:b:u:l, bg}), 1 started, 0 paused, 6 scheduled, 7 pending: manifests:webref-2-en-us-19071200 @ * {m:b:u:l, bg}, manifests:spelling_correction-22110320 * {W:b:I:l, bg}, kg_collections_table:collections_table_main_21980965fbd997111d89f86c16e9e090 * {W:b:u:l, bg}, actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848 * {W:b:u:l, bg}, text-classifier-annotator:tc_model_a3d2c1298643d7cc3b5703308fd5b2d0 * {W:b:u:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 * {W:b:u:l, bg}, text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea * {W:b:u:l, bg}
+12-03 07:40:50.985  1653  2164 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-03 07:40:50.987  1473  3240 I MlBenchmarkInstaller: Intent: android.intent.action.BOOT_COMPLETED [CONTEXT service_id=340 ]
+12-03 07:40:50.987  1473  3240 I MlBenchmarkInstaller: onInitRuntimeState(), intent action=android.intent.action.BOOT_COMPLETED [CONTEXT service_id=340 ]
+12-03 07:40:50.995  1653  1653 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gm.
+12-03 07:40:50.997  1653  3400 I AiAiEcho: AppIndexer Package:[com.google.android.gm] UserProfile:[0] Enabled:[true].
+12-03 07:40:50.997  1653  3400 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gm], userId:[0], reason:[package is updated.].
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:2676)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at cjj.c(PG:7)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at cju.g(PG:8)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at cju.i(Unknown Source:3)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at cju.h(PG:2)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at cjv.a(PG:3)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at dgq.run(PG:41)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at dgq.run(PG:69)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at dgq.run(PG:67)
+12-03 07:40:51.001  1653  2097 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1012)
+12-03 07:40:51.011  1653  1653 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.devicelockcontroller.
+12-03 07:40:51.012  1653  3401 I AiAiEcho: AppIndexer Package:[com.google.android.devicelockcontroller] UserProfile:[0] Enabled:[true].
+12-03 07:40:51.012  1653  3401 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.devicelockcontroller], userId:[0], reason:[package is updated.].
+12-03 07:40:51.019  1653  1653 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.rkpdapp.
+12-03 07:40:51.020  1653  2728 I AiAiEcho: AppIndexer Package:[com.google.android.rkpdapp] UserProfile:[0] Enabled:[true].
+12-03 07:40:51.020  1653  2728 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.rkpdapp], userId:[0], reason:[package is updated.].
+12-03 07:40:51.022  4386  4615 I TestRunner: finished: lyricsOffsetStored(uz.dinov.auralis.DatabaseTest)

@@ -1,0 +1,11 @@
+PASS uz.dinov.auralis.DatabaseTest.statsAggregatesRealEvents
+PASS uz.dinov.auralis.DatabaseTest.queuePersistsOrder
+PASS uz.dinov.auralis.DatabaseTest.favoritesToggle
+PASS uz.dinov.auralis.DatabaseTest.tracksUpsertUpdateDelete
+PASS uz.dinov.auralis.DatabaseTest.lyricsOffsetStored
+PASS uz.dinov.auralis.DatabaseTest.playlistCrudReorderAndFilesUntouched
+PASS uz.dinov.auralis.DiscoveryAndPlaybackTest.playbackThroughMediaSessionService
+PASS uz.dinov.auralis.DiscoveryAndPlaybackTest.discoversRealFilesWithMetadataAndDetectsRemoval
+PASS uz.dinov.auralis.MigrationTest.currentSchemaMatchesExportedJson
+PASS uz.dinov.auralis.NavigationTest.onboardingNavigationAndLanguages
+TOTAL tests=10 failures=0 errors=0 skipped=0

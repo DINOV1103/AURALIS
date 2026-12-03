@@ -1,0 +1,46 @@
+12-03 07:40:58.698  4386  4615 I TestRunner: started: discoversRealFilesWithMetadataAndDetectsRemoval(uz.dinov.auralis.DiscoveryAndPlaybackTest)
+12-03 07:40:58.701  4386  4615 I UiAutomationPermGranter: Permission: android.permission.READ_MEDIA_AUDIO is already granted!
+12-03 07:40:58.719  1647  3336 I MediaProvider: Deleted 0 0 0 0 0 0 0 items on external_primary due to uz.dinov.auralis.debug
+12-03 07:40:58.727  1013  4025 D BtGatt.GattService: registerScanner() - UUID=20aebf12-7b61-4117-ac00-ee1d244c686c
+12-03 07:40:58.729  1647  3336 W MediaProvider: isAppCloneUserPair for user 0: false
+12-03 07:40:58.732  1013  4025 I bt_stack: [INFO:le_scanning_manager.cc(155)] RegisterScanner in shim layer
+12-03 07:40:58.734  1013  1202 D BtGatt.GattService: onScannerRegistered() - UUID=20aebf12-7b61-4117-ac00-ee1d244c686c, scannerId=2, status=0
+12-03 07:40:58.734  1427  1963 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+12-03 07:40:58.737  1647  3336 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/AuralisTest/.pending-1796888458-Auralis Test A.wav. Uid: 10192
+12-03 07:40:58.737  1013  4025 D BtGatt.GattService: start scan with filters
+12-03 07:40:58.767  1013  4025 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+12-03 07:40:58.775  1013  4025 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
+12-03 07:40:58.776  1013  4025 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-03 07:40:58.777  1013  4025 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-03 07:40:58.778  1013  1345 D BtGatt.ScanManager: handling starting scan
+12-03 07:40:58.817  1427  1427 W DiscoveryManager: BroadcastReceiver not registered
+12-03 07:40:58.821  1427  3356 I DiscoveryManager: Filter criteria(null) scannerFlags(2)
+12-03 07:40:58.835  1427  4103 I GCoreUlr: WorldUpdater:com.google.gservices.intent.action.GSERVICES_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-03 07:40:58.844  1473  1473 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-03 07:40:58.851  1647  3336 D MediaProvider: Moving /storage/emulated/0/Music/AuralisTest/.pending-1796888458-Auralis Test A.wav to /storage/emulated/0/Music/AuralisTest/Auralis Test A.wav
+12-03 07:40:58.861  1427  1427 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-03 07:40:58.862  1647  3336 W MediaProvider: isAppCloneUserPair for user 0: false
+12-03 07:40:58.866  1647  3336 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/AuralisTest/.pending-1796888458-Auralis Test B.wav. Uid: 10192
+12-03 07:40:58.872  1427  3356 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-03 07:40:58.878  1427  1496 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-03 07:40:58.887   516  1724 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-03 07:40:58.891   516   516 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-03 07:40:58.896   516  1181 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-03 07:40:58.899  1427  4103 I GCoreUlr: Unbound from all signal providers.
+12-03 07:40:58.899   516  2037 I RemoteProvisionSysSvc: Fetching key 10131 for client 258307971
+12-03 07:40:58.899   516  2037 I RegistrationProxy: getKeyAsync operation started with callback 183500032
+12-03 07:40:58.900  3666  3786 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 168902641
+12-03 07:40:58.900  3666  3786 I RkpdRegistrationBinder: Key successfully assigned to client
+12-03 07:40:58.902   516   516 I RemoteProvisionSysSvc: Successfully fetched key for client 258307971
+12-03 07:40:58.962  1427  1427 I GCoreUlr: Unbound from all signal providers.
+12-03 07:40:58.962  1427  1427 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-03 07:40:58.973  1647  3336 D MediaProvider: Moving /storage/emulated/0/Music/AuralisTest/.pending-1796888458-Auralis Test B.wav to /storage/emulated/0/Music/AuralisTest/Auralis Test B.wav
+12-03 07:40:58.992  1427  1427 I CastMediaRouteProvider: Published 0 routes
+12-03 07:40:59.002  1473  3907 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-03 07:40:59.003  1473  3907 W Pay     : No account found on the task or the device. Notification task will not be rescheduled. [CONTEXT service_id=198 ]
+12-03 07:40:59.018   822   901 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-03 07:40:59.022   822   901 D MediaDeviceManager: Can not get LocalBluetoothLeBroadcast
+12-03 07:40:59.028  1647  3336 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external_primary due to uz.dinov.auralis.debug
+12-03 07:40:59.028  3072  3096 W SystemServiceRegistry: No service published for: persistent_data_block
+12-03 07:40:59.052  1647  3336 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external_primary due to uz.dinov.auralis.debug
+12-03 07:40:59.054  4386  4615 I TestRunner: finished: discoversRealFilesWithMetadataAndDetectsRemoval(uz.dinov.auralis.DiscoveryAndPlaybackTest)

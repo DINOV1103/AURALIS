@@ -1,0 +1,9 @@
+12-03 07:40:50.656  4386  4615 I TestRunner: started: queuePersistsOrder(uz.dinov.auralis.DatabaseTest)
+12-03 07:40:50.668  1653  2164 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 4906 ms. elapsed since start
+12-03 07:40:50.668  1653  2164 I SP.AiAi : Download stopped: manifests:captions_i18n_v0_background-20210623, succeeded, size: 3481
+12-03 07:40:50.669  1427  2143 I LSR     : Cancelling periodic location reporting maintenance task [CONTEXT service_id=277 ]
+12-03 07:40:50.673  1427  1490 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+12-03 07:40:50.679  1473  3241 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-03 07:40:50.680  1473  3241 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-03 07:40:50.680  1473  3241 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-03 07:40:50.724  4386  4615 I TestRunner: finished: queuePersistsOrder(uz.dinov.auralis.DatabaseTest)

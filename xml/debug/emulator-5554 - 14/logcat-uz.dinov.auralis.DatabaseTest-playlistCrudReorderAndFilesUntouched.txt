@@ -1,0 +1,29 @@
+12-03 07:40:51.025  4386  4615 I TestRunner: started: playlistCrudReorderAndFilesUntouched(uz.dinov.auralis.DatabaseTest)
+12-03 07:40:51.026  1473  3240 I MlBenchmarkInstaller: Feature is disabled. [CONTEXT service_id=340 ]
+12-03 07:40:51.027  1473  1473 I MlBenchmarkInstaller: Feature unrequest success = true [CONTEXT service_id=340 ]
+12-03 07:40:51.044  1473  3241 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-03 07:40:51.044  1473  3241 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-03 07:40:51.044  1473  3241 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-03 07:40:51.055  1653  2033 I SP.AiAi : Registering captions_i18n_v0_mandatory.20210623, url: null, constraints: *:b:u:l, flags: *, requested: 20210623, current: -1
+12-03 07:40:51.059  1653  2033 I SP.AiAi : Registering captions_i18n_v0_en-US.20210623, url: null, constraints: *:b:u:l, flags: *, requested: 20210623, current: -1
+12-03 07:40:51.062  1473  3240 W ChimeraUtils: Module com.google.android.gms.mobiledataplan missing resource null(0)
+12-03 07:40:51.076   824  1004 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-03 07:40:51.088  1473  4581 W MDM     : [229] aywf.d: Q+ devices does not need device admin.
+12-03 07:40:51.089  1473  4581 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-03 07:40:51.094  1089  2002 D EGL_emulation: app_time_stats: avg=1511.60ms min=1511.60ms max=1511.60ms count=1
+12-03 07:40:51.108  1473  4581 I NearbyDiscovery: Trigger rescan contextual cards [CONTEXT service_id=265 ]
+12-03 07:40:51.128  1473  4581 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-03 07:40:51.137   824  1004 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-03 07:40:51.137   824  1004 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-03 07:40:51.144   824  1004 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-03 07:40:51.155   516   544 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-03 07:40:51.155   516   544 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-03 07:40:51.159  1653  1653 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-03 07:40:51.161  1653  3298 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-03 07:40:51.161  1653  3298 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-03 07:40:51.175  1653  1653 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-03 07:40:51.177  1653  3400 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-03 07:40:51.177  1653  3400 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-03 07:40:51.201  1473  4580 I MS_RegUtils: checking registration with Lighter
+12-03 07:40:51.223  1473  4581 I NearbyFastPair: onInitRuntimeState isEnableWearableListener: false [CONTEXT service_id=265 ]
+12-03 07:40:51.228  4386  4615 I TestRunner: finished: playlistCrudReorderAndFilesUntouched(uz.dinov.auralis.DatabaseTest)
