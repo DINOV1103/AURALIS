@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AURALIS lint sozlamalari. Repo'da "app.lint.xml", yig'ilganda app/lint.xml bo'ladi.
+  Faqat loyihaga taalluqli bo'lmagan tekshiruvlar yumshatilgan; qolganlari standart darajada.
+-->
+<lint>
+    <!-- Interfeys matnlari Kotlin'da (Strings*.kt) uch tilda; strings.xml faqat tizim matnlari uchun -->
+    <issue id="MissingTranslation" severity="ignore" />
+    <!-- Kutubxona versiyalari ataylab qotirilgan (bir-biriga mos barqaror to'plam) -->
+    <issue id="GradleDependency" severity="informational" />
+    <issue id="NewerVersionAvailable" severity="ignore" />
+    <issue id="AndroidGradlePluginVersion" severity="informational" />
+    <!-- APK sifatida tarqatiladi; Play'dagi targetSdk muddati LIMITATIONS.md da ochiq yozilgan -->
+    <issue id="ExpiredTargetSdkVersion" severity="informational" />
+    <issue id="OldTargetApi" severity="informational" />
+</lint>

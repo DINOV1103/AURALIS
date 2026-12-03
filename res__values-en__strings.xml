@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_compact_name">AURALIS — compact</string>
+    <string name="widget_premium_name">AURALIS — premium</string>
+    <string name="widget_compact_desc">Current song and playback controls</string>
+    <string name="widget_premium_desc">Album artwork, song and controls</string>
+    <string name="notification_channel_name">Now playing</string>
+</resources>

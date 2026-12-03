@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_compact_name">AURALIS — компактный</string>
+    <string name="widget_premium_name">AURALIS — премиум</string>
+    <string name="widget_compact_desc">Текущий трек и управление</string>
+    <string name="widget_premium_desc">Обложка альбома, трек и управление</string>
+    <string name="notification_channel_name">Сейчас играет</string>
+</resources>

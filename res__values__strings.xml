@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tizim darajasidagi matnlar (standart til: o'zbek). Ilova ichidagi matnlar Strings*.kt da. -->
+<resources>
+    <string name="app_name" translatable="false">AURALIS</string>
+    <string name="widget_compact_name">AURALIS — ixcham</string>
+    <string name="widget_premium_name">AURALIS — premium</string>
+    <string name="widget_compact_desc">Joriy qoʻshiq va boshqaruv tugmalari</string>
+    <string name="widget_premium_desc">Albom muqovasi, qoʻshiq va boshqaruv</string>
+    <string name="notification_channel_name">Hozir ijro etilmoqda</string>
+</resources>

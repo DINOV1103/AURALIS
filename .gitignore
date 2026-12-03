@@ -1,0 +1,14 @@
+build-project/
+build/
+.gradle/
+*.apk
+*.aab
+local.properties
+.idea/
+# Imzo kalitlari hech qachon commit qilinmaydi (faqat GitHub Secrets)
+*.jks
+*.keystore
+*.p12
+signing.properties
+ci-out/
+smoke-out/

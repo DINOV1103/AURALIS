@@ -1,0 +1,133 @@
+# AURALIS — APK yig'ish (smoke testdan mustaqil).
+#  1) Tekis repo assemble.sh orqali Android loyihasiga yig'iladi
+#  2) debug + release (R8, resurs qisqartirish) APK yig'iladi
+#  3) Imzo: AURALIS_KEYSTORE_BASE64 secret bo'lsa — doimiy release kaliti;
+#     bo'lmasa — vaqtinchalik "preview" kalit (yangilanishda qayta o'rnatish kerak bo'ladi)
+#  4) APK artifact + "latest" Release; hisobotlar "ci-build" branch'iga
+name: Build APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths-ignore: [ '**.md', 'auralis_*.png' ]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: Loyiha tuzilmasini yig'ish
+        timeout-minutes: 2
+        run: bash assemble.sh build-project
+
+      - name: Release kalitini tayyorlash
+        timeout-minutes: 2
+        env:
+          KS_B64: ${{ secrets.AURALIS_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.AURALIS_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.AURALIS_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.AURALIS_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/auralis.jks"
+            echo "AURALIS_KEYSTORE_FILE=$RUNNER_TEMP/auralis.jks" >> "$GITHUB_ENV"
+            echo "AURALIS_KEYSTORE_PASSWORD=$KS_PASS" >> "$GITHUB_ENV"
+            echo "AURALIS_KEY_ALIAS=$KEY_ALIAS" >> "$GITHUB_ENV"
+            echo "AURALIS_KEY_PASSWORD=$KEY_PASS" >> "$GITHUB_ENV"
+            echo "SIGN_MODE=release" >> "$GITHUB_ENV"
+          else
+            echo "::warning::AURALIS_KEYSTORE_BASE64 secret yo'q — APK vaqtinchalik preview kalit bilan imzolanadi (SIGNING.md ga qarang)."
+            P=$(openssl rand -hex 16)
+            keytool -genkeypair -storetype PKCS12 -keystore "$RUNNER_TEMP/preview.p12" -alias preview -keyalg RSA -keysize 2048 \
+              -validity 3650 -storepass "$P" -keypass "$P" -dname "CN=AURALIS Preview Build" >/dev/null 2>&1
+            echo "AURALIS_KEYSTORE_FILE=$RUNNER_TEMP/preview.p12" >> "$GITHUB_ENV"
+            echo "AURALIS_KEYSTORE_PASSWORD=$P" >> "$GITHUB_ENV"
+            echo "AURALIS_KEY_ALIAS=preview" >> "$GITHUB_ENV"
+            echo "AURALIS_KEY_PASSWORD=$P" >> "$GITHUB_ENV"
+            echo "SIGN_MODE=preview" >> "$GITHUB_ENV"
+          fi
+
+      - name: APK yig'ish (debug + release)
+        timeout-minutes: 30
+        working-directory: build-project
+        run: |
+          set -o pipefail
+          echo "::group::Gradle"
+          gradle assembleDebug assembleRelease --no-daemon --stacktrace --console=plain 2>&1 | tee ../build.log
+          echo "::endgroup::"
+
+      - name: APK nomlash va tekshirish
+        timeout-minutes: 3
+        run: |
+          VER=$(grep -m1 'versionName' app.build.gradle.kts | sed -E 's/.*"(.*)".*/\1/')
+          echo "VER=$VER" >> "$GITHUB_ENV"
+          mkdir -p dist
+          cp build-project/app/build/outputs/apk/release/app-release.apk "dist/AURALIS-$VER.apk"
+          cp build-project/app/build/outputs/apk/debug/app-debug.apk "dist/AURALIS-$VER-debug.apk"
+          BT="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
+          "$BT/apksigner" verify --print-certs "dist/AURALIS-$VER.apk" | tee dist/signature.txt
+          "$BT/aapt2" dump badging "dist/AURALIS-$VER.apk" | head -20 > dist/badging.txt || true
+          ls -l dist | tee dist/sizes.txt
+          echo "mode=$SIGN_MODE" >> dist/signature.txt
+
+      - name: Android Studio loyihasi ZIP
+        timeout-minutes: 3
+        run: |
+          cd build-project && gradle wrapper --gradle-version 8.11.1 --no-daemon -q || true
+          rm -rf app/build build .gradle
+          cd .. && mv build-project AURALIS && zip -qr "dist/AURALIS-$VER-android-studio-project.zip" AURALIS && mv AURALIS build-project
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AURALIS-apk
+          path: |
+            dist/*.apk
+            dist/*.zip
+          retention-days: 30
+
+      - name: Release (latest) — faqat main
+        if: github.ref == 'refs/heads/main'
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NOTE="Avtomatik yig'ilgan AURALIS $VER (commit ${GITHUB_SHA::7}). Imzo: $SIGN_MODE."
+          if [ "$SIGN_MODE" = "preview" ]; then NOTE="$NOTE Diqqat: preview kalit — keyingi yangilanishda ilovani qayta o'rnatish kerak bo'ladi."; fi
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest dist/AURALIS-$VER.apk dist/AURALIS-$VER-debug.apk dist/AURALIS-$VER-android-studio-project.zip \
+            --title "AURALIS $VER — oxirgi yig'ma" --notes "$NOTE" --target "$GITHUB_SHA" --prerelease
+
+      - name: Hisobotlarni "ci-build" branch'iga yozish
+        if: always()
+        timeout-minutes: 3
+        run: |
+          R=/tmp/ci-out; mkdir -p $R
+          cp build.log $R/ 2>/dev/null || true
+          grep -E "^e: |^w: |error:|FAILURE|What went wrong" -A3 build.log > $R/errors.txt 2>/dev/null || true
+          cp dist/*.txt $R/ 2>/dev/null || true
+          mkdir -p $R/schemas && cp -r build-project/app/schemas/* $R/schemas/ 2>/dev/null || true
+          echo "${GITHUB_SHA}" > $R/commit.txt
+          echo "${{ job.status }}" > $R/status.txt
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git checkout -q --orphan ci-build; git rm -rfq . ; git clean -ffdxq
+          cp -r $R/* . ; git add -A; git commit -qm "build ${GITHUB_SHA::7} ${{ job.status }}" || true
+          git push -qf origin ci-build
