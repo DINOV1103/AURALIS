@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="uz.dinov.auralis.domain.LibraryOpsTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-03T07:38:30" hostname="ip-10-0-131-208" time="0.066">
+  <properties/>
+  <testcase name="duplicatesKeepOneCopyPreferringMusicFolder" classname="uz.dinov.auralis.domain.LibraryOpsTest" time="0.044"/>
+  <testcase name="letterIndexPointsToFirstOccurrence" classname="uz.dinov.auralis.domain.LibraryOpsTest" time="0.001"/>
+  <testcase name="durationToleranceTwoSeconds" classname="uz.dinov.auralis.domain.LibraryOpsTest" time="0.001"/>
+  <testcase name="scannerHelpers" classname="uz.dinov.auralis.domain.LibraryOpsTest" time="0.008"/>
+  <testcase name="sortingByEachField" classname="uz.dinov.auralis.domain.LibraryOpsTest" time="0.001"/>
+  <testcase name="snapshotGroupsAndHidesCorrectly" classname="uz.dinov.auralis.domain.LibraryOpsTest" time="0.007"/>
+  <testcase name="searchMatchesAllTokensAcrossScripts" classname="uz.dinov.auralis.domain.LibraryOpsTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

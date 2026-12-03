@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="uz.dinov.auralis.playback.PlaybackLogicTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-03T07:38:30" hostname="ip-10-0-131-208" time="0.014">
+  <properties/>
+  <testcase name="sortSettingParsing" classname="uz.dinov.auralis.playback.PlaybackLogicTest" time="0.002"/>
+  <testcase name="listenThresholds" classname="uz.dinov.auralis.playback.PlaybackLogicTest" time="0.0"/>
+  <testcase name="recommendationsUseOnlyLocalLibraryAndHistory" classname="uz.dinov.auralis.playback.PlaybackLogicTest" time="0.009"/>
+  <testcase name="trackerCountsOnlyPlayingTime" classname="uz.dinov.auralis.playback.PlaybackLogicTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="uz.dinov.auralis.playback.AudioAnalysisTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-03T07:38:30" hostname="ip-10-0-131-208" time="0.041">
+  <properties/>
+  <testcase name="headroomPreventsClipping" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.001"/>
+  <testcase name="sinePeaksInMatchingBand" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.018"/>
+  <testcase name="eqPresetsInterpolateAndClamp" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.001"/>
+  <testcase name="silenceProducesNoBars" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.001"/>
+  <testcase name="louderSignalGivesHigherLevel" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.005"/>
+  <testcase name="bassEnergyReactsToLowFrequencies" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.007"/>
+  <testcase name="presetEncoding" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.001"/>
+  <testcase name="replayGainParsingAndUslt" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.005"/>
+  <testcase name="gainConversion" classname="uz.dinov.auralis.playback.AudioAnalysisTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

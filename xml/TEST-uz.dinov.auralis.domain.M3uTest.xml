@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="uz.dinov.auralis.domain.M3uTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-03T07:38:30" hostname="ip-10-0-131-208" time="0.003">
+  <properties/>
+  <testcase name="roundTripWriteParseMatch" classname="uz.dinov.auralis.domain.M3uTest" time="0.003"/>
+  <testcase name="matchesByFileNameAndLabelSkipsUnknown" classname="uz.dinov.auralis.domain.M3uTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
