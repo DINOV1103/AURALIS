@@ -1,0 +1,19 @@
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:9:8 'class Virtualizer : AudioEffect' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:93:23 'class Virtualizer : AudioEffect' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:106:22 'constructor(p0: Int, p1: Int): Virtualizer' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:114:46 'val strengthSupported: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:123:42 'val strengthSupported: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:160:23 'val strengthSupported: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:160:44 'fun setStrength(p0: Short): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:9:8 'class Virtualizer : AudioEffect' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:93:23 'class Virtualizer : AudioEffect' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:106:22 'constructor(p0: Int, p1: Int): Virtualizer' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:114:46 'val strengthSupported: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:123:42 'val strengthSupported: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:160:23 'val strengthSupported: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/AURALIS/AURALIS/build-project/app/src/main/java/uz/dinov/auralis/playback/AudioEffects.kt:160:44 'fun setStrength(p0: Short): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:compileDebugJavaWithJavac

@@ -1,0 +1,5 @@
+V3.0 Signer: certificate DN: CN=AURALIS Preview Build
+V3.0 Signer: certificate SHA-256 digest: ccdb720e71b96480853303e0a8af06498c69e7717c1f15179827fa3261da0b1f
+V3.0 Signer: certificate SHA-1 digest: eb3279c7a5c6c020c96710cb59bcd8ab2c4829f4
+V3.0 Signer: certificate MD5 digest: dbc58913a4fd7c4fd4df213089ec12ca
+mode=preview

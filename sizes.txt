@@ -1,0 +1,6 @@
+total 28780
+-rw-r--r-- 1 runner runner 24518068 Dec  3 07:39 AURALIS-1.0.0-debug.apk
+-rw-r--r-- 1 runner runner  4940961 Dec  3 07:39 AURALIS-1.0.0.apk
+-rw-r--r-- 1 runner runner     1575 Dec  3 07:39 badging.txt
+-rw-r--r-- 1 runner runner      310 Dec  3 07:39 signature.txt
+-rw-r--r-- 1 runner runner        0 Dec  3 07:39 sizes.txt
