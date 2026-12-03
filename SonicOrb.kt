@@ -135,7 +135,7 @@ fun SonicOrb(track: Track?, isPlaying: Boolean, reactive: Boolean, animationLeve
             // 4) Vinil disk va ariqchalar
             drawCircle(Color(0xFF07090F), vinylR, c)
             var g = vinylR * 0.98f
-            while (g > vinylR * 0.64f) { drawCircle(Color(0x0DFFFFFF), g, c, style = Stroke(0.7.dp.toPx())); g -= vinylR * 0.035f }
+            while (g > vinylR * 0.80f) { drawCircle(Color(0x0DFFFFFF), g, c, style = Stroke(0.7.dp.toPx())); g -= vinylR * 0.035f }
             rotate(angle, c) {
                 drawCircle(
                     Brush.sweepGradient(listOf(Color.Transparent, Color(0x22FFFFFF), Color.Transparent, Color.Transparent, Color(0x18FFFFFF), Color.Transparent), c),
@@ -147,7 +147,7 @@ fun SonicOrb(track: Track?, isPlaying: Boolean, reactive: Boolean, animationLeve
         // 5) Muqova (tanib bo'ladigan holda), vinil bilan birga aylanadi
         ArtworkImage(
             track,
-            Modifier.size(side * 0.66f * 0.60f).graphicsLayer { rotationZ = angle },
+            Modifier.size(side * 0.66f * 0.80f).graphicsLayer { rotationZ = angle },
             shape = CircleShape, sizeHint = 360.dp,
         )
         // 6) Markaziy o'q

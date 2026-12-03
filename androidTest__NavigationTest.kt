@@ -25,8 +25,29 @@ class NavigationTest {
     val permission: GrantPermissionRule = if (Build.VERSION.SDK_INT >= 33)
         GrantPermissionRule.grant(Manifest.permission.READ_MEDIA_AUDIO) else GrantPermissionRule.grant(Manifest.permission.READ_EXTERNAL_STORAGE)
 
-    private fun waitText(text: String, timeout: Long = 15_000) =
-        compose.waitUntil(timeout) { compose.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty() }
+    private fun has(text: String) = compose.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty()
+
+    /** Matn paydo bo'lishini kutadi; bo'lmasa ekrandagi matnlarni xato xabariga qo'shadi (tashxis uchun). */
+    private fun waitText(text: String, timeout: Long = 15_000) {
+        try {
+            compose.waitUntil(timeout) { has(text) }
+        } catch (e: Throwable) {
+            val visible = compose.onAllNodes(hasText("", substring = true)).fetchSemanticsNodes()
+                .mapNotNull { it.config.getOrNull(androidx.compose.ui.semantics.SemanticsProperties.Text)?.joinToString() }
+                .take(40).joinToString(" | ")
+            throw AssertionError("'$text' topilmadi. Ekranda: $visible", e)
+        }
+    }
+
+    /** Bosish ro'yxatga olinmasa (animatsiya/qayta kompozitsiya paytida) 3 martagacha qayta bosadi. */
+    private fun clickUntil(label: String, expect: String) {
+        repeat(3) {
+            compose.waitForIdle()
+            compose.onAllNodesWithText(label).onFirst().performClick()
+            try { compose.waitUntil(5_000) { has(expect) }; return } catch (_: Throwable) {}
+        }
+        waitText(expect)
+    }
 
     @Test fun onboardingNavigationAndLanguages() {
         val app = ApplicationProvider.getApplicationContext<AuralisApp>()
@@ -44,21 +65,16 @@ class NavigationTest {
                 compose.onAllNodesWithText("Oʻtkazib yuborish").onFirst().performClick()
             }
             waitText("Bosh sahifa")
-            compose.onAllNodesWithText("Kutubxona").onFirst().performClick()
-            waitText("Musiqalar")
-            compose.onAllNodesWithText("Qidiruv").onFirst().performClick()
-            waitText("Qoʻshiq, ijrochi, albom qidiring…")
-            compose.onAllNodesWithText("Sozlamalar").onFirst().performClick()
-            waitText("TIL")
-            compose.onAllNodesWithText("English").onFirst().performClick()
+            clickUntil("Kutubxona", "Musiqalar")
+            clickUntil("Qidiruv", "Qoʻshiq, ijrochi, albom qidiring…")
+            clickUntil("Sozlamalar", "TIL")
+            clickUntil("English", "LANGUAGE")
             waitText("Home")
-            waitText("LANGUAGE")
-            compose.onAllNodesWithText("Русский").onFirst().performClick()
+            clickUntil("Русский", "ЯЗЫК")
             waitText("Главная")
-            compose.onAllNodesWithText("Oʻzbekcha").onFirst().performClick()
+            clickUntil("Oʻzbekcha", "TIL")
             waitText("Bosh sahifa")
-            compose.onAllNodesWithText("Bosh sahifa").onFirst().performClick()
-            waitText("Bugun qanday kayfiyatdasiz?")
+            clickUntil("Bosh sahifa", "Bugun qanday kayfiyatdasiz?")
         }
     }
 }

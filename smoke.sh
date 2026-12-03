@@ -35,14 +35,22 @@ q() { adb shell content query --uri content://media/external/audio/media --proje
 
 adb wait-for-device
 for i in $(seq 1 90); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 2; done
+for i in $(seq 1 30); do [ "$(adb shell getprop init.svc.bootanim | tr -d '\r')" = "stopped" ] && break; sleep 2; done
+sleep 5
 adb shell settings put system screen_off_timeout 1800000
 adb shell input keyevent KEYCODE_WAKEUP; adb shell wm dismiss-keyguard 2>/dev/null; sleep 1
 log "device: $(adb shell getprop ro.build.version.release | tr -d '\r') (API $(adb shell getprop ro.build.version.sdk | tr -d '\r'))"
 
 # ---------------- 1) Audio fayllarni qurilmaga joylash va MediaStore indeksatsiyasi
-adb shell mkdir -p /sdcard/Music/AuralisSmoke /sdcard/Download
-adb push fixtures/Music/AuralisSmoke/. /sdcard/Music/AuralisSmoke/ >/dev/null
-adb push fixtures/Download/aurora_test_tone.mp3 /sdcard/Download/ >/dev/null
+# Yuklanishdan so'ng /sdcard (FUSE) darhol tayyor bo'lmasligi mumkin — yozish ishlaguncha kutiladi
+for i in $(seq 1 40); do
+  adb shell "mkdir -p /sdcard/Music/AuralisSmoke /sdcard/Download && touch /sdcard/Download/.auralis_probe && rm /sdcard/Download/.auralis_probe" >/dev/null 2>&1 && break
+  sleep 3
+done
+for i in $(seq 1 6); do
+  adb push fixtures/Music/AuralisSmoke/. /sdcard/Music/AuralisSmoke/ >/dev/null 2>&1 && adb push fixtures/Download/aurora_test_tone.mp3 /sdcard/Download/ >/dev/null 2>&1 && break
+  echo "push qayta urinish $i"; sleep 5
+done
 adb shell content call --uri content://media/ --method scan_volume --arg external_primary >/dev/null 2>&1 || true
 for f in $(adb shell ls /sdcard/Music/AuralisSmoke/ | tr -d '\r') /sdcard/Download/aurora_test_tone.mp3; do
   case "$f" in /*) p="$f" ;; *) p="/sdcard/Music/AuralisSmoke/$f" ;; esac
