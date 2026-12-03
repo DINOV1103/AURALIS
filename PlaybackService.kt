@@ -1,3 +1,5 @@
+@file:androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
+
 package uz.dinov.auralis.playback
 
 import android.app.PendingIntent
@@ -83,8 +85,8 @@ class PlaybackService : MediaSessionService() {
         player.repeatMode = s.repeatMode
         PlaybackHub.attach(player)
 
-        tracker = ListenTracker(onRecord = { sess ->
-            val id = sess.key.toLongOrNull() ?: return@ListenTracker
+        tracker = ListenTracker(onRecord = record@{ sess ->
+            val id = sess.key.toLongOrNull() ?: return@record
             val t = c.library.snapshot.value.byId[id]
             scope.launch(Dispatchers.IO) {
                 c.stats.record(

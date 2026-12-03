@@ -71,4 +71,5 @@ jobs:
           cp -r /tmp/res/* . ; git add -A; git commit -qm "smoke ${GITHUB_SHA::7}" || true
           git push -qf origin ci-smoke
       - name: Holat
-        run: grep -q "^RESULT: PASS" /tmp/res/summary.txt
+        run: |
+          grep -q "^RESULT: PASS" /tmp/res/summary.txt
